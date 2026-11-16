@@ -1,0 +1,5 @@
+- **Any Forge Energy mod** works with the Energy Drawer. Cables see at most 2,147,483,647 FE; the front, Jade and The One Probe show the real total.
+- **Mekanism**: chemical tanks, tubes and the Configurator work with Chemical Drawers.
+- **Ars Nouveau**: relays, apparatus, imbuement and sourcelinks work with the Source Drawer.
+- **Jade** and **The One Probe**: bars for every content, on drawers and controllers.
+- **Other loaders and versions**: NeoForge 1.21.1 only for now.
